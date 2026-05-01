@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS notes (id SERIAL PRIMARY KEY, title TEXT, content TEXT, tags TEXT[]);
